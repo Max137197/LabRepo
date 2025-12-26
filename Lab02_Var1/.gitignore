@@ -1,0 +1,32 @@
+# Ignore build outputs
+bin/
+obj/
+Logs/
+
+# Ignore user-specific files
+*.user
+*.userosscache
+.vs/
+.vscode/
+.cursor/
+
+# Ignore packages and dependencies
+packages/
+*.nupkg
+.nuget/
+.nuget/packages/
+
+# Ignore OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Ignore local configuration files
+appsettings.Development.json
+appsettings.Production.json
+secrets.json
+config.json
