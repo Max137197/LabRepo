@@ -30,3 +30,6 @@ appsettings.Development.json
 appsettings.Production.json
 secrets.json
 config.json
+bin/
+obj/
+dotnet-install.sh
